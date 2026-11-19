@@ -39,3 +39,15 @@
 - [ejercicio 8.3.py](https://github.com/dvilladasa-hub/Programacion_Orientada_a_Objetos_2026_2S/raw/main/ejercicio%208.3.py) — imágenes: [cilindro](https://github.com/dvilladasa-hub/Programacion_Orientada_a_Objetos_2026_2S/raw/main/cilindro.png) · [esfera](https://github.com/dvilladasa-hub/Programacion_Orientada_a_Objetos_2026_2S/raw/main/esfera.png) · [pirámide](https://github.com/dvilladasa-hub/Programacion_Orientada_a_Objetos_2026_2S/raw/main/piramide.png) · [prisma pentagonal](https://github.com/dvilladasa-hub/Programacion_Orientada_a_Objetos_2026_2S/raw/main/prisma%20pentagonal.png)
 
 </details>
+
+
+<details>
+<summary><b>Actividad 4</b></summary>
+
+- [punto 1.py](https://github.com/dvilladasa-hub/Programacion_Orientada_a_Objetos_2026_2S/raw/main/punto%201.py)
+- [punto 2.py](https://github.com/dvilladasa-hub/Programacion_Orientada_a_Objetos_2026_2S/raw/main/punto%202.py)
+- [punto 3.py](https://github.com/dvilladasa-hub/Programacion_Orientada_a_Objetos_2026_2S/raw/main/punto%203.py)
+- [punto 4.py](https://github.com/dvilladasa-hub/Programacion_Orientada_a_Objetos_2026_2S/raw/main/punto%204.py)
+- [punto 5.py](https://github.com/dvilladasa-hub/Programacion_Orientada_a_Objetos_2026_2S/raw/main/punto%205.py)
+
+</details>
