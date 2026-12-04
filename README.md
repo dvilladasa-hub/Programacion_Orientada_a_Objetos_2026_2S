@@ -51,3 +51,12 @@
 - [punto 5.py](https://github.com/dvilladasa-hub/Programacion_Orientada_a_Objetos_2026_2S/raw/main/punto%205.py)
 
 </details>
+
+
+<details>
+<summary><b>Actividad 5</b></summary>
+
+- [Ejercicio 8.4.py](https://github.com/dvilladasa-hub/Programacion_Orientada_a_Objetos_2026_2S/raw/main/Ejercicio%208.4.py)
+- [Ejercicio 8.5.py](https://github.com/dvilladasa-hub/Programacion_Orientada_a_Objetos_2026_2S/raw/main/Ejercicio%208.5.py)
+
+</details>
