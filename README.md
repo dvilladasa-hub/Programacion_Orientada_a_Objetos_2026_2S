@@ -60,3 +60,13 @@
 - [Ejercicio 8.5.py](https://github.com/dvilladasa-hub/Programacion_Orientada_a_Objetos_2026_2S/raw/main/Ejercicio%208.5.py)
 
 </details>
+
+
+<details>
+<summary><b>Actividad 6</b></summary>
+
+CRUD de contactos con interfaz gráfica (tkinter) y archivos de texto, con perfiles.
+
+- [final.py](https://github.com/dvilladasa-hub/Programacion_Orientada_a_Objetos_2026_2S/raw/main/final.py)
+
+</details>
